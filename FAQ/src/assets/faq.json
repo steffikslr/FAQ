@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "question": "Wie kann ich mich registrieren?",
+    "answer": "Klicke auf den Registrieren-Button oben rechts und fülle das Formular aus."
+  },
+  {
+    "id": 2,
+    "question": "Wie ändere ich mein Passwort?",
+    "answer": "Gehe zu den Einstellungen, wähle 'Passwort ändern' und folge den Anweisungen."
+  },
+  {
+    "id": 3,
+    "question": "Wie kann ich den Support kontaktieren?",
+    "answer": "Du kannst uns per E-Mail unter support@example.com oder über das Kontaktformular erreichen."
+  },
+  {
+    "id": 4,
+    "question": "Sind meine persönlichen Daten sicher?",
+    "answer": "Ja, wir verwenden moderne Verschlüsselung und halten uns an die Datenschutzbestimmungen."
+  },
+  {
+    "id": 5,
+    "question": "Kann ich mein Konto löschen?",
+    "answer": "Ja, sende uns einfach eine E-Mail mit der Bitte um Löschung deines Kontos."
+  }
+]
